@@ -1,0 +1,152 @@
+/* Updated CSS to match first layout styling */
+
+:root[b-y9obw7rtys] {
+    --primary-color: #2c3e50;
+    --secondary-color: #3498db;
+    --accent-color: #e74c3c;
+    --success-color: #27ae60;
+    --warning-color: #f39c12;
+    --light-bg: #ecf0f1;
+    --dark-text: #2c3e50;
+}
+
+/* Remove conflicting navbar brand styles and use modern styling */
+a.navbar-brand[b-y9obw7rtys] {
+    color: white !important;
+    font-weight: 700;
+    font-size: 1.5rem;
+    text-decoration: none;
+    white-space: normal;
+    text-align: left; /* Changed from center to left */
+    word-break: normal; /* Changed from break-all to normal */
+}
+
+a.navbar-brand:hover[b-y9obw7rtys] {
+    color: #ecf0f1 !important;
+}
+
+/* Update general link styling to match theme */
+a[b-y9obw7rtys] {
+    color: var(--secondary-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover[b-y9obw7rtys] {
+    color: var(--primary-color);
+}
+
+/* Update button styling to match gradient theme */
+.btn-primary[b-y9obw7rtys] {
+    color: #fff;
+    background: linear-gradient(135deg, var(--secondary-color) 0%, var(--primary-color) 100%);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover[b-y9obw7rtys] {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+    background: linear-gradient(135deg, var(--secondary-color) 0%, var(--primary-color) 100%);
+    border: none;
+}
+
+.btn-primary:focus[b-y9obw7rtys], .btn-primary:active[b-y9obw7rtys] {
+    background: linear-gradient(135deg, var(--secondary-color) 0%, var(--primary-color) 100%);
+    border: none;
+    box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+}
+
+/* Update nav pills to match theme */
+.nav-pills .nav-link.active[b-y9obw7rtys], 
+.nav-pills .show > .nav-link[b-y9obw7rtys] {
+    color: #fff;
+    background: linear-gradient(135deg, var(--secondary-color) 0%, var(--primary-color) 100%);
+    border: none;
+}
+
+/* Keep useful border utilities but update colors to match theme */
+.border-top[b-y9obw7rtys] {
+    border-top: 1px solid rgba(44, 62, 80, 0.1) !important;
+}
+
+.border-bottom[b-y9obw7rtys] {
+    border-bottom: 1px solid rgba(44, 62, 80, 0.1) !important;
+}
+
+/* Update box shadow to match modern theme */
+.box-shadow[b-y9obw7rtys] {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Keep button styling consistent */
+button.accept-policy[b-y9obw7rtys] {
+    font-size: 1rem;
+    line-height: inherit;
+}
+
+/* REMOVE CONFLICTING FOOTER POSITIONING - this was causing overlap issues */
+/* The footer positioning is now handled by the main layout */
+.footer[b-y9obw7rtys] {
+    /* Removed conflicting positioning */
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: white;
+    padding: 2rem 0;
+    margin-top: 3rem;
+    white-space: normal; /* Changed from nowrap */
+    line-height: normal; /* Changed from 60px */
+}
+
+.footer a[b-y9obw7rtys] {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover[b-y9obw7rtys] {
+    color: white;
+}
+
+/* Additional utilities to prevent layout conflicts */
+.container[b-y9obw7rtys] {
+    max-width: 1200px;
+}
+
+main[b-y9obw7rtys] {
+    min-height: calc(100vh - 200px);
+    padding: 2rem 0;
+}
+
+/* Page header styling to match theme */
+.page-header[b-y9obw7rtys] {
+    background: linear-gradient(135deg, var(--light-bg) 0%, white 100%);
+    padding: 2rem 0;
+    margin-bottom: 2rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.page-title[b-y9obw7rtys] {
+    color: var(--primary-color);
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.page-subtitle[b-y9obw7rtys] {
+    color: #7f8c8d;
+    font-size: 1.1rem;
+}
+
+/* Dropdown styling */
+.dropdown-menu[b-y9obw7rtys] {
+    border: none;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 0.5rem;
+}
+
+.dropdown-item:hover[b-y9obw7rtys] {
+    background-color: var(--light-bg);
+    color: var(--primary-color);
+}
