@@ -1,7 +1,116 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Migrations\\20251110115821_Managent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StudentManagement\\Migrations\\20251110115821_Managent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\studentmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\studentmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Migrations\\20251110113254_Student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StudentManagement\\Migrations\\20251110113254_Student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Migrations\\20251110112343_Student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StudentManagement\\Migrations\\20251110112343_Student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Migrations\\20251110111448_Student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StudentManagement\\Migrations\\20251110111448_Student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\views\\students\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\views\\students\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\views\\students\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\views\\students\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\views\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\views\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|c:\\users\\providence limited\\source\\repos\\studentmanagement\\studentmanagement\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BDF104E-5716-4E72-B195-0E5F67CC5701}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +118,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 17,
           "Children": [
             {
               "$type": "Bookmark",
@@ -62,6 +171,361 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20251110112343_Student.cs",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Migrations\\20251110112343_Student.cs",
+              "RelativeDocumentMoniker": "StudentManagement\\Migrations\\20251110112343_Student.cs",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Migrations\\20251110112343_Student.cs",
+              "RelativeToolTip": "StudentManagement\\Migrations\\20251110112343_Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T11:23:43.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "StudentManagement\\appsettings.json",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\appsettings.json",
+              "RelativeToolTip": "StudentManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-08T15:26:25.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentManagement.csproj",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\StudentManagement.csproj",
+              "RelativeDocumentMoniker": "StudentManagement\\StudentManagement.csproj",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\StudentManagement.csproj",
+              "RelativeToolTip": "StudentManagement\\StudentManagement.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-07T08:14:31.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "StudentManagement\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "StudentManagement\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T08:14:17.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "StudentManagement\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "StudentManagement\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAAAJkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T09:24:22.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20251110115821_Managent.cs",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Migrations\\20251110115821_Managent.cs",
+              "RelativeDocumentMoniker": "StudentManagement\\Migrations\\20251110115821_Managent.cs",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Migrations\\20251110115821_Managent.cs",
+              "RelativeToolTip": "StudentManagement\\Migrations\\20251110115821_Managent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T11:58:22.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20251110113254_Student.cs",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Migrations\\20251110113254_Student.cs",
+              "RelativeDocumentMoniker": "StudentManagement\\Migrations\\20251110113254_Student.cs",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Migrations\\20251110113254_Student.cs",
+              "RelativeToolTip": "StudentManagement\\Migrations\\20251110113254_Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T11:32:54.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "StudentManagement\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "StudentManagement\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T15:02:12.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "StudentManagement\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "StudentManagement\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T08:22:49.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "StudentManagement\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Properties\\launchSettings.json",
+              "RelativeToolTip": "StudentManagement\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-10T10:23:02.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Program.cs",
+              "RelativeDocumentMoniker": "StudentManagement\\Program.cs",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Program.cs",
+              "RelativeToolTip": "StudentManagement\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T08:27:23.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251110111448_Student.cs",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Migrations\\20251110111448_Student.cs",
+              "RelativeDocumentMoniker": "StudentManagement\\Migrations\\20251110111448_Student.cs",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Migrations\\20251110111448_Student.cs",
+              "RelativeToolTip": "StudentManagement\\Migrations\\20251110111448_Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T11:14:49.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "StudentManagement\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Models\\Student.cs",
+              "RelativeToolTip": "StudentManagement\\Models\\Student.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBYAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T08:21:48.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Models\\Enrollment.cs",
+              "RelativeDocumentMoniker": "StudentManagement\\Models\\Enrollment.cs",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Models\\Enrollment.cs",
+              "RelativeToolTip": "StudentManagement\\Models\\Enrollment.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T10:45:08.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "StudentManagement\\Models\\Course.cs",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Models\\Course.cs",
+              "RelativeToolTip": "StudentManagement\\Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T10:45:37.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "StudentManagement\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "StudentManagement\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T08:33:35.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "StudentManagement\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "StudentManagement\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T09:21:04.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\Students\\Index.cshtml",
+              "RelativeDocumentMoniker": "StudentManagement\\Views\\Students\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\Students\\Index.cshtml",
+              "RelativeToolTip": "StudentManagement\\Views\\Students\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T08:19:50.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\Students\\Create.cshtml",
+              "RelativeDocumentMoniker": "StudentManagement\\Views\\Students\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\Students\\Create.cshtml",
+              "RelativeToolTip": "StudentManagement\\Views\\Students\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T08:16:55.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\Students\\Delete.cshtml",
+              "RelativeDocumentMoniker": "StudentManagement\\Views\\Students\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\Students\\Delete.cshtml",
+              "RelativeToolTip": "StudentManagement\\Views\\Students\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T08:18:14.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\Students\\Details.cshtml",
+              "RelativeDocumentMoniker": "StudentManagement\\Views\\Students\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\Students\\Details.cshtml",
+              "RelativeToolTip": "StudentManagement\\Views\\Students\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T08:18:42.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\Students\\Edit.cshtml",
+              "RelativeDocumentMoniker": "StudentManagement\\Views\\Students\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\Students\\Edit.cshtml",
+              "RelativeToolTip": "StudentManagement\\Views\\Students\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T08:19:17.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "StudentManagement\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "StudentManagement\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T09:29:45.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "StudentManagement\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "StudentManagement\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T10:48:45.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "StudentManagement\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "StudentManagement\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T09:22:50.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "StudentManagement\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "StudentManagement\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T09:25:51.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "StudentManagement\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\Providence Limited\\source\\repos\\StudentManagement\\StudentManagement\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "StudentManagement\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-07T10:53:20.945Z",
+              "EditorCaption": ""
             }
           ]
         }
